@@ -4,3 +4,6 @@
 
 # Custom ignore files
 .conignore
+
+# Dependencies
+node_modules/
